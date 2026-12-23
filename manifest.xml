@@ -1,0 +1,2664 @@
+<?xml version="1.0" encoding="utf-8"?>
+<container>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_10.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_11.java">
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_12.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="119" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_13.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_14.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_15.java">
+      <flaw line="120" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_16.java">
+      <flaw line="114" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_17.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="112" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_21.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="98" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_31.java">
+      <flaw line="120" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_41.java">
+      <flaw line="90" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_42.java">
+      <flaw line="119" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_45.java">
+      <flaw line="96" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_51a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_52a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_53a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_54a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_66a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_67a.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_68a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_71a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_72a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_73a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_74a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_75a.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__File_81a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_01.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="83" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_02.java">
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_03.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_04.java">
+      <flaw line="95" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_05.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="95" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_06.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="94" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_07.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="94" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_08.java">
+      <flaw line="64" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="102" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_09.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_10.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_11.java">
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_12.java">
+      <flaw line="89" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_13.java">
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_14.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="88" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_15.java">
+      <flaw line="90" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_16.java">
+      <flaw line="51" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="84" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_17.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="83" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_21.java">
+      <flaw line="92" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_31.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="91" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_41.java">
+      <flaw line="85" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_42.java">
+      <flaw line="90" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_45.java">
+      <flaw line="91" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_51a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_52a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_53a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_54a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_66a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_67a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_68a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_71a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_72a.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_73a.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_74a.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_75a.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__PropertiesFile_81a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_01.java">
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_02.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_03.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_04.java">
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_05.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_06.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_07.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_08.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_09.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_10.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_11.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_12.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_13.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_14.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_15.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_16.java">
+      <flaw line="37" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_17.java">
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_21.java">
+      <flaw line="78" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="47" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_31.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_41.java">
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_42.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_45.java">
+      <flaw line="74" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_51a.java">
+      <flaw line="30" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_52a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_53a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_54a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_66a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_67a.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_68a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_71a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_72a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_73a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_74a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_75a.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__Property_81a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_01.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_02.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_03.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_04.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="111" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_05.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="111" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_06.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="110" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_07.java">
+      <flaw line="110" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_08.java">
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_09.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_10.java">
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_11.java">
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_12.java">
+      <flaw line="105" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_13.java">
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_14.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="104" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_15.java">
+      <flaw line="106" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_16.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="100" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_17.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_21.java">
+      <flaw line="96" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_31.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="107" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_41.java">
+      <flaw line="89" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_42.java">
+      <flaw line="106" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_45.java">
+      <flaw line="95" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_51a.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_52a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_53a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_54a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_66a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_67a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_68a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_71a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_72a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_73a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_74a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_75a.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__URLConnection_81a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_01.java">
+      <flaw line="114" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_02.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_03.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_04.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="124" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_05.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="124" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_06.java">
+      <flaw line="123" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_07.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="123" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_08.java">
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="131" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_09.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_10.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_11.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_12.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_13.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_14.java">
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_15.java">
+      <flaw line="119" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_16.java">
+      <flaw line="113" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_17.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="114" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_21.java">
+      <flaw line="96" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_31.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="122" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_41.java">
+      <flaw line="91" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_42.java">
+      <flaw line="121" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_45.java">
+      <flaw line="97" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_51a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_52a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_53a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_54a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_66a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_67a.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_68a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_71a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_72a.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_73a.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_74a.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_75a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__connect_tcp_81a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_01.java">
+      <flaw line="51" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="94" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_02.java">
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_03.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_04.java">
+      <flaw line="106" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_05.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="106" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_06.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="105" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_07.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="105" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_08.java">
+      <flaw line="63" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="113" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_09.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_10.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_11.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_12.java">
+      <flaw line="100" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_13.java">
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_14.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_15.java">
+      <flaw line="101" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="51" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_16.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="95" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_17.java">
+      <flaw line="51" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="94" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_21.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="91" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_31.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="102" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_41.java">
+      <flaw line="84" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_42.java">
+      <flaw line="101" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_45.java">
+      <flaw line="90" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_51a.java">
+      <flaw line="47" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_52a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_53a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_54a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_66a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_67a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_68a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_71a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_72a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_73a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_74a.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_75a.java">
+      <flaw line="51" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__console_readLine_81a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_01.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="112" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_02.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_03.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_04.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="123" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_05.java">
+      <flaw line="123" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_06.java">
+      <flaw line="122" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_07.java">
+      <flaw line="122" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_08.java">
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="130" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_09.java">
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_10.java">
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_11.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_12.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="117" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_13.java">
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_14.java">
+      <flaw line="116" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_15.java">
+      <flaw line="118" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_16.java">
+      <flaw line="112" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_17.java">
+      <flaw line="112" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_21.java">
+      <flaw line="96" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_31.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="120" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_41.java">
+      <flaw line="90" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_42.java">
+      <flaw line="119" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_45.java">
+      <flaw line="96" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_51a.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_52a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_53a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_54a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_66a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_67a.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_68a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_71a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_72a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_73a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_74a.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_75a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__database_81a.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_01.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_02.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_03.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_04.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_05.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_06.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_07.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_08.java">
+      <flaw line="56" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="75" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_09.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_10.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_11.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_12.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="62" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_13.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_14.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_15.java">
+      <flaw line="44" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="63" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_16.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_17.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_21.java">
+      <flaw line="84" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_31.java">
+      <flaw line="62" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_41.java">
+      <flaw line="75" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_42.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_45.java">
+      <flaw line="81" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_51a.java">
+      <flaw line="37" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_52a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_53a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_54a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_66a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_67a.java">
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_68a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_71a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_72a.java">
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_73a.java">
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_74a.java">
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_75a.java">
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getCookies_Servlet_81a.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_01.java">
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_02.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_03.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_04.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_05.java">
+      <flaw line="60" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="43" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_06.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_07.java">
+      <flaw line="42" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_08.java">
+      <flaw line="50" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_09.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_10.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_11.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_12.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_13.java">
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_14.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_15.java">
+      <flaw line="55" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_16.java">
+      <flaw line="37" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_17.java">
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_21.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="78" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_31.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="53" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_41.java">
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_42.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_45.java">
+      <flaw line="74" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_51a.java">
+      <flaw line="30" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_52a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_53a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_54a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_66a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_67a.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_68a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_71a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_72a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_73a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_74a.java">
+      <flaw line="32" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_75a.java">
+      <flaw line="36" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getParameter_Servlet_81a.java">
+      <flaw line="31" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_01.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_02.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_03.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_04.java">
+      <flaw line="73" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_05.java">
+      <flaw line="45" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="73" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_06.java">
+      <flaw line="44" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="72" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_07.java">
+      <flaw line="44" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="72" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_08.java">
+      <flaw line="52" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="80" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_09.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_10.java">
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_11.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_12.java">
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_13.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_14.java">
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_15.java">
+      <flaw line="40" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="68" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_16.java">
+      <flaw line="62" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_17.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="38" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_21.java">
+      <flaw line="49" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="80" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_31.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="67" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_41.java">
+      <flaw line="71" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_42.java">
+      <flaw line="66" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_45.java">
+      <flaw line="77" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_51a.java">
+      <flaw line="33" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_52a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_53a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_54a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_66a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_67a.java">
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_68a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_71a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_72a.java">
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_73a.java">
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_74a.java">
+      <flaw line="35" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_75a.java">
+      <flaw line="39" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__getQueryString_Servlet_81a.java">
+      <flaw line="34" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_01.java">
+      <flaw line="129" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_02.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_03.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_04.java">
+      <flaw line="139" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="64" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_05.java">
+      <flaw line="64" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="139" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_06.java">
+      <flaw line="138" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="63" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_07.java">
+      <flaw line="63" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="138" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_08.java">
+      <flaw line="71" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="146" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_09.java">
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_10.java">
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_11.java">
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_12.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="133" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_13.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_14.java">
+      <flaw line="132" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_15.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="134" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_16.java">
+      <flaw line="128" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_17.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="129" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_21.java">
+      <flaw line="54" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="99" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_22a.java">
+      <flaw line="48" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_31.java">
+      <flaw line="64" name="CWE-015: External Control of System or Configuration Setting"/>
+      <flaw line="137" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_41.java">
+      <flaw line="94" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_42.java">
+      <flaw line="136" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_45.java">
+      <flaw line="100" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_51a.java">
+      <flaw line="57" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_52a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_52b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_53a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_53b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_53c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_54a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_54b.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_54c.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_54d.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_61a.java">
+      <flaw line="41" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_66a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_67a.java">
+      <flaw line="63" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_68a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_71a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_72a.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_73a.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_74a.java">
+      <flaw line="59" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_75a.java">
+      <flaw line="61" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_81_bad.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_81_base.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_81_goodG2B.java"/>
+    <file path="CWE15_External_Control_of_System_or_Configuration_Setting__listen_tcp_81a.java">
+      <flaw line="58" name="CWE-015: External Control of System or Configuration Setting"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_01.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="90" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_02.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_03.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_04.java">
+      <flaw line="106" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="46" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_05.java">
+      <flaw line="46" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="106" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_06.java">
+      <flaw line="104" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="44" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_07.java">
+      <flaw line="104" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="44" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_08.java">
+      <flaw line="112" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="52" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_09.java">
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_10.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_11.java">
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_12.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="100" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_13.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_14.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="99" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_15.java">
+      <flaw line="41" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="102" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_16.java">
+      <flaw line="95" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="40" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_17.java">
+      <flaw line="97" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="44" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_21.java">
+      <flaw line="42" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_22a.java">
+      <flaw line="43" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_31.java">
+      <flaw line="41" name="CWE-190: Integer Overflow or Wraparound"/>
+      <flaw line="97" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_41.java">
+      <flaw line="49" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_42.java">
+      <flaw line="97" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_45.java">
+      <flaw line="54" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_51a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_52a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_52b.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_53a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_53b.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_53c.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_54a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_54b.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_54c.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_54d.java"/>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_61a.java">
+      <flaw line="30" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_66a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_67a.java">
+      <flaw line="44" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_68a.java">
+      <flaw line="40" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_71a.java">
+      <flaw line="39" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_72a.java">
+      <flaw line="40" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_73a.java">
+      <flaw line="40" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_74a.java">
+      <flaw line="40" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_75a.java">
+      <flaw line="42" name="CWE-190: Integer Overflow or Wraparound"/>
+    </file>
+    <file path="CWE190_Integer_Overflow__byte_console_readLine_add_75b.java"/>
+  </testcase>
+</container>
